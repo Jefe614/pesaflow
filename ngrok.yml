@@ -1,0 +1,6 @@
+version: "2"
+tunnels:
+  pesaflow:
+    proto: http
+    addr: 8000
+    inspect: true          # enables the web inspector at localhost:4040

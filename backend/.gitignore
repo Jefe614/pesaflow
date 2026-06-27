@@ -1,0 +1,43 @@
+# Django / Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+.venv/
+
+# Django
+*.log
+local_settings.py
+db.sqlite3
+media/
+staticfiles/
+
+# Environment variables / secrets
+.env
+.env.*
+
+# Packaging
+*.egg-info/
+.dist/
+.build/
+
+# Coverage / testing
+.coverage
+coverage.xml
+htmlcov/
+.pytest_cache/
+
+# Tools
+.mypy_cache/
+.ruff_cache/
+.pyre/
+
+# Editors
+.vscode/
+.idea/
+.DS_Store
+
+# Docker
+*.pid
